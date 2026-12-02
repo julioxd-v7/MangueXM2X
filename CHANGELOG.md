@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.2.0] - 2026-12-02
+### Adicionado
+- Sobre: dois painéis lado a lado, um para Rômulo e outro para Júlio, com espaço para foto (por enquanto a inicial) e um texto curto. Textos provisórios até eles mandarem os próprios.
+
 ## [3.1.2] - 2026-12-02
 ### Mudado
 - Sobre: o item "Quem responde" passou a se chamar "Desenvolvedores".
