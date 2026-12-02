@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.15.0] - 2026-12-02
+### Adicionado
+- Sobre: cartão "Por que fechar com a gente" com seis benefícios (fala direto com quem programa, preço fechado por escrito, domínio no seu nome, feito do zero para o celular, pedido pronto no WhatsApp, ajustes do seu jeito).
+
 ## [3.14.1] - 2026-12-02
 ### Mudado
 - Botão do cabeçalho: "Orçamento" virou "Entre em contato" (no celular aparece "Contato" para caber ao lado do Menu).
