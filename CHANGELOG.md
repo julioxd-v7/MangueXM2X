@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.1.1] - 2026-12-02
+### Mudado
+- Botão de WhatsApp do menu menor, verde e com ícone de conversa; texto encurtado para "WhatsApp" (leitores de tela continuam ouvindo "Chamar no WhatsApp").
+
 ## [3.1.0] - 2026-12-02
 ### Mudado
 - CSS e JavaScript saíram do `index.html` para `css/site.css` e `js/site.js` (diffs menores e cache melhor).
