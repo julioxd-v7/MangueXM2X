@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.6.1] - 2026-12-02
+### Adicionado
+- Linha final no rodapé: "© 2026 MangueX" e "Desenvolvido pela MangueX".
+
 ## [3.6.0] - 2026-12-02
 ### Adicionado
 - Rodapé com efeitos: um caranguejo pequeno anda de um lado a outro pela borda de cima, o logo do rodapé infla e treme como o do topo, os links ganham sublinhado laranja que se desenha e sobem um pouco, e o ponto de "Paulista, Pernambuco" pulsa.
