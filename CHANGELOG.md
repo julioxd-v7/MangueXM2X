@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.14.0] - 2026-12-02
+### Adicionado
+- Sobre: ilustração do mascote (o caranguejo da MangueX) programando num notebook, com o código sendo digitado na tela, o corpo e as garras no ritmo da digitação, a antena piscando e símbolos de código (</>, { }, fn(), =>) subindo.
+
 ## [3.13.0] - 2026-12-02
 ### Adicionado
 - Perguntas frequentes: "Mas qual seria o meu benefício tendo um site?", como primeira pergunta.

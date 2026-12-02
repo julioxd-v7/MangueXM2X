@@ -697,3 +697,27 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
   .f-code .cl5{animation-delay:1s}.f-code .cl6{animation-delay:1.25s}.f-code .cl7{animation-delay:1.5s}
 }
 @keyframes typeLine{0%{stroke-dashoffset:10}25%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-10}}
+
+/* mascot coding on a laptop (Sobre) */
+.mascot{margin:28px 0 0;max-width:440px}
+.mascot svg{width:100%;height:auto;display:block;overflow:visible}
+.mascot .m-crab *{transform-box:fill-box}
+.mascot .cl{transform-origin:70% 20%}.mascot .cr{transform-origin:30% 20%}
+@media (prefers-reduced-motion:no-preference){
+  .mascot .m-crab{animation:mType .32s ease-in-out infinite alternate}
+  .mascot .cl{animation:mTapL .32s ease-in-out infinite alternate}
+  .mascot .cr{animation:mTapR .32s ease-in-out .16s infinite alternate}
+  .mascot .a1{animation:blink 1s steps(1) infinite}.mascot .a2{animation:blink 1s steps(1) .5s infinite}
+  .mascot .lc{stroke-dasharray:110;stroke-dashoffset:110;animation:mLine 4s ease-out infinite}
+  .mascot .l2{animation-delay:.3s}.mascot .l3{animation-delay:.6s}.mascot .l4{animation-delay:.9s}.mascot .l5{animation-delay:1.2s}.mascot .l6{animation-delay:1.5s}.mascot .l7{animation-delay:1.8s}.mascot .l8{animation-delay:2.1s}
+  .mascot .m-caret{animation:blink .8s steps(1) infinite}
+  .mascot .tk{animation:mFloat 4.5s ease-out infinite;opacity:0}
+  .mascot .t2{animation-delay:.9s}.mascot .t3{animation-delay:1.8s}.mascot .t4{animation-delay:2.7s}.mascot .t5{animation-delay:3.6s}
+}
+@media (prefers-reduced-motion:reduce){.mascot .tk{opacity:.8}}
+@keyframes mType{to{transform:translateY(3px)}}
+@keyframes mTapL{to{transform:rotate(-7deg) translateY(4px)}}
+@keyframes mTapR{to{transform:rotate(7deg) translateY(4px)}}
+@keyframes mLine{0%{stroke-dashoffset:110}35%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes mFloat{0%{opacity:0;transform:translateY(16px)}20%{opacity:1}70%{opacity:.9}100%{opacity:0;transform:translateY(-36px)}}
+@media (max-width:860px){.mascot{max-width:340px;margin-inline:auto}}
