@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.3.1] - 2026-12-02
+### Mudado
+- Fotos reais de Rômulo e Júlio nos perfis do Sobre.
+
 ## [3.3.0] - 2026-12-02
 ### Adicionado
 - Perfis de Rômulo e Júlio expandem ao clicar: a foto cresce, o botão + vira ×, e abrem um texto maior, as áreas de cada um e um botão de WhatsApp. Textos ainda provisórios.
