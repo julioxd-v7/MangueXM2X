@@ -688,3 +688,12 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
   .mast nav{grid-column:1/-1;justify-self:stretch}
   .mast .wa{padding:8px 14px}
 }
+
+/* laptop full of code (Desenvolvedores tile) */
+.f-code svg{width:30px;height:24px}
+@media (prefers-reduced-motion:no-preference){
+  .f-code g path{stroke-dasharray:10;stroke-dashoffset:10;animation:typeLine 3.2s ease-in-out infinite}
+  .f-code .cl2{animation-delay:.25s}.f-code .cl3{animation-delay:.5s}.f-code .cl4{animation-delay:.75s}
+  .f-code .cl5{animation-delay:1s}.f-code .cl6{animation-delay:1.25s}.f-code .cl7{animation-delay:1.5s}
+}
+@keyframes typeLine{0%{stroke-dashoffset:10}25%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-10}}

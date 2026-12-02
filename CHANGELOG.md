@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.12.2] - 2026-12-02
+### Mudado
+- Cartão "Desenvolvedores" do Sobre: no lugar das fotos (que já aparecem nos perfis logo abaixo), um ícone de notebook com linhas de código coloridas sendo digitadas.
+
 ## [3.12.1] - 2026-12-02
 ### Mudado
 - Cabeçalho: links do menu centralizados no meio da página, logo à esquerda e botão Orçamento à direita. No celular, Orçamento fica visível ao lado do botão Menu.
