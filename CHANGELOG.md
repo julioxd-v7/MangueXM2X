@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.4.1] - 2026-12-02
+### Mudado
+- Botão do menu: "WhatsApp" virou "Orçamento", laranja, e leva ao formulário de contato no fim da página.
+
 ## [3.4.0] - 2026-12-02
 ### Adicionado
 - Perguntas frequentes com efeito ao passar o mouse: faixa escura entra da esquerda, o texto desliza e o botão + vira um círculo laranja girando.
