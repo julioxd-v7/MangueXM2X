@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.2.2] - 2026-12-02
+### Mudado
+- Fotos de perfil de Rômulo e Júlio agora são circulares, com borda laranja, e mostram uma silhueta até as fotos reais entrarem (`assets/romulo.jpg` e `assets/julio.jpg`).
+
 ## [3.2.1] - 2026-12-02
 ### Mudado
 - Painéis de Rômulo e Júlio bem menores: foto quadrada de 96 px ao lado do texto.
