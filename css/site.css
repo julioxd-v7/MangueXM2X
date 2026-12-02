@@ -388,12 +388,37 @@ form .btn{width:100%;min-height:54px;font-size:17px}
 .err{color:#ff9b70;font-size:14px;margin-top:8px}
 
 /* ---------- footer ---------- */
-footer{background:var(--lama);color:#b9b5aa;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;padding-block:36px}
+footer{position:relative;background:var(--lama);color:#b9b5aa;font-size:15px;border-top:1px solid var(--lama-3);overflow:hidden}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;padding-block:56px 36px}
 footer .brand{color:var(--espuma)}
+footer .brand svg{width:34px}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
 footer a{text-decoration:none}
-footer a:hover{color:var(--espuma)}
+footer nav a{position:relative;display:inline-block;padding:4px 0;transition:color .2s,transform .25s cubic-bezier(.34,1.7,.5,1)}
+footer nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--uca);transform:scaleX(0);transform-origin:right;transition:transform .3s cubic-bezier(.2,.75,.25,1)}
+footer nav a:hover,footer nav a:focus-visible{color:var(--espuma);transform:translateY(-2px)}
+footer nav a:hover::after,footer nav a:focus-visible::after{transform:scaleX(1);transform-origin:left}
+.place{display:inline-flex;align-items:center;gap:8px}
+.pin{position:relative;width:8px;height:8px;border-radius:50%;background:var(--uca)}
+.pin::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--uca);opacity:0}
+/* little crab walking along the footer's top edge */
+.walker{position:absolute;left:0;right:0;top:10px;height:28px;pointer-events:none}
+.walker-in{position:absolute;left:0;top:0;width:40px;color:var(--uca);opacity:.9}
+.walker .wk{width:40px;height:auto;overflow:visible}
+.walker .wk *{transform-box:fill-box}
+.walker .bl{transform-origin:100% 0}.walker .br{transform-origin:0 0}
+@media (prefers-reduced-motion:no-preference){
+  .walker-in{animation:walk 22s linear infinite}
+  .walker .wk{animation:bob .3s ease-in-out infinite alternate}
+  .walker .bl{animation:legL .15s ease-in-out infinite alternate}
+  .walker .br{animation:legR .15s ease-in-out .07s infinite alternate}
+  .walker .a1{animation:blink 1.4s steps(1) infinite}
+  .walker .a2{animation:blink 1.4s steps(1) .7s infinite}
+  .pin::after{animation:pulse 2.2s ease-out infinite}
+}
+@keyframes walk{0%{transform:translateX(-60px)}48%{transform:translateX(calc(100vw + 20px))}50%{transform:translateX(calc(100vw + 20px)) scaleX(-1)}98%{transform:translateX(-60px) scaleX(-1)}100%{transform:translateX(-60px)}}
+@keyframes bob{to{transform:translateY(-2px)}}
+@keyframes pulse{0%{opacity:.8;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
 
 /* ---------- responsive ---------- */
 @media (max-width:1080px){
