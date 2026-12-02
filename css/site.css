@@ -721,3 +721,6 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 @keyframes mLine{0%{stroke-dashoffset:110}35%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
 @keyframes mFloat{0%{opacity:0;transform:translateY(16px)}20%{opacity:1}70%{opacity:.9}100%{opacity:0;transform:translateY(-36px)}}
 @media (max-width:860px){.mascot{max-width:340px;margin-inline:auto}}
+.mast .wa{white-space:nowrap}
+.wa-short{display:none}
+@media (max-width:560px){.wa-long{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.wa-short{display:inline}}
