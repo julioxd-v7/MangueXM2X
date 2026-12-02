@@ -23,6 +23,14 @@ const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
   target=goal();y=target;tick();
 })();
 
+// team profiles: tap to expand
+document.querySelectorAll('.p-head').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const card=btn.closest('.person'),open=!card.classList.contains('open');
+    card.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);
+  });
+});
+
 // menu
 const mb=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
 const setMenu=o=>{mb.setAttribute('aria-expanded',o);menu.classList.toggle('open',o)};
