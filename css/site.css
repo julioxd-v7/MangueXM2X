@@ -67,9 +67,9 @@ button,input,textarea{font:inherit;color:inherit}
   .mast nav a:hover,.mast nav a:focus-visible{transform:scale(1.12)}
   .mast nav a:active{transform:scale(.96);transition-duration:.1s}
 }
-.mast nav .wa{display:inline-flex;align-items:center;gap:6px;background:var(--uca);color:var(--lama);font-weight:600;font-size:14px;margin-left:8px;padding:7px 16px}
+.mast .wa{display:inline-flex;align-items:center;gap:6px;background:var(--uca);color:var(--lama);font-weight:600;font-size:14px;margin-left:8px;padding:7px 16px}
 .wa-ic{width:18px;height:18px;flex:none}
-.mast nav .wa:hover{background:#ff7a43}
+.mast .wa:hover{background:#ff7a43}
 .menu-btn{display:none;background:none;border:1px solid rgba(244,242,236,.35);border-radius:99px;padding:9px 16px;font-size:15px;cursor:pointer}
 
 /* ---------- hero ---------- */
@@ -458,7 +458,7 @@ footer .credit a:hover{color:#ff7a43}
 @media (max-width:860px){
   .mast nav{position:absolute;top:72px;right:var(--gutter);left:var(--gutter);flex-direction:column;align-items:stretch;background:var(--lama);border-radius:16px;padding:10px;display:none}
   .mast nav.open{display:flex}
-  .mast nav .wa{margin:6px 0 0;justify-content:center;padding:12px}
+  .mast .wa{margin:6px 0 0;justify-content:center;padding:12px}
   .menu-btn{display:inline-block}
   .head,.faq .cols,.contact .cols{grid-template-columns:1fr}
   .proj.feature{grid-template-columns:1fr}
@@ -672,3 +672,19 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 .seg-you a:hover .seg-go,.seg-you a:focus-visible .seg-go{transform:translateX(6px) scale(1.1)}
 .seg-aside{grid-template-columns:1fr}
 .seg-list li.seg-you,.seg-list li.seg-you:nth-child(n){padding:0;background:rgba(242,102,43,.1)}
+
+/* header: brand left, links centered on the page, Orçamento right */
+.mast .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.mast .brand{justify-self:start}
+.mast nav{justify-self:center}
+.mast-end{justify-self:end;display:flex;align-items:center;gap:10px}
+.mast .wa{text-decoration:none;border-radius:99px;margin-left:0}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .mast .wa{transition:transform .32s cubic-bezier(.34,1.8,.5,1),background-color .15s}
+  .mast .wa:hover,.mast .wa:focus-visible{transform:scale(1.12)}
+}
+@media (max-width:860px){
+  .mast .wrap{grid-template-columns:1fr auto}
+  .mast nav{grid-column:1/-1;justify-self:stretch}
+  .mast .wa{padding:8px 14px}
+}
