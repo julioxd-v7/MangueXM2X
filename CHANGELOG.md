@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.1.2] - 2026-12-02
+### Mudado
+- Sobre: o item "Quem responde" passou a se chamar "Desenvolvedores".
+
 ## [3.1.1] - 2026-12-02
 ### Mudado
 - Botão de WhatsApp do menu menor, verde e com ícone de conversa; texto encurtado para "WhatsApp" (leitores de tela continuam ouvindo "Chamar no WhatsApp").
