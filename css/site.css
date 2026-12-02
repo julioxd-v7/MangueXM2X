@@ -662,3 +662,13 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 }
 @keyframes fping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.5)}}
 @keyframes fhop{40%{transform:translateY(-5px) rotate(-6deg)}}
+
+/* segments: 4 columns (8 cards incl. "o seu ramo") */
+@media (min-width:1081px){.seg-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.seg-list .seg-you{padding:0;border:1.5px dashed var(--uca);background:rgba(242,102,43,.08)}
+.seg-list li.seg-you,.seg-list li.seg-you:nth-child(n){border:1.5px dashed var(--uca)}
+.seg-you a{display:flex;flex-direction:column;gap:10px;height:100%;padding:24px 22px 26px;text-decoration:none;color:inherit;position:relative}
+.seg-you .seg-go{margin-top:auto;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--uca);color:var(--lama);font-weight:700;transition:transform .3s cubic-bezier(.34,1.7,.5,1)}
+.seg-you a:hover .seg-go,.seg-you a:focus-visible .seg-go{transform:translateX(6px) scale(1.1)}
+.seg-aside{grid-template-columns:1fr}
+.seg-list li.seg-you,.seg-list li.seg-you:nth-child(n){padding:0;background:rgba(242,102,43,.1)}

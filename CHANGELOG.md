@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.12.0] - 2026-12-02
+### Adicionado
+- "Pensado para o seu ramo": novo cartão Estúdios (tatuagem, piercing e beleza) e um cartão tracejado "O seu ramo" que leva ao contato. A grade passou a ter 4 colunas no computador (2 no tablet, 1 no celular).
+
 ## [3.11.1] - 2026-12-02
 ### Mudado
 - Marquee: "Aqui futuramente estará o seu!" com exclamação.
