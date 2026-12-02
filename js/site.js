@@ -34,6 +34,68 @@ const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
   setTimeout(()=>{if(document.getElementById('intro'))done()},4000);
 })();
 
+// scroll reveal: elements rise into place the first time they enter the screen
+(()=>{
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+  const groups=[
+    ['.head h2',''],['.head p',''],
+    ['.about h2','rv-left'],['.about .lead','rv-left'],['.about-cols > div','rv-right',.12],['.facts > div','',.1],['.team .person','',.15],
+    ['.proj','',.08],
+    ['.svc-group','',.12],['.svc-panel','rv-zoom'],
+    ['.seg-list li','',.08],['.seg-aside p','',.12],
+    ['.steps4 li','',.14],
+    ['.faq h2','rv-left'],['.faq details','',.07],
+    ['.contact h2','rv-left'],['.contact .lede','rv-left'],['.contact .direct','rv-left'],['#pedido','rv-right'],
+    ['footer .wrap:not(.credit) > *','',.08]
+  ];
+  const els=[];
+  groups.forEach(([sel,cls,step])=>{
+    document.querySelectorAll(sel).forEach((el,i)=>{
+      if(el.closest('.hero'))return;
+      el.classList.add('rv');if(cls)el.classList.add(cls);
+      if(step)el.style.setProperty('--d',(Math.min(i,6)*step).toFixed(2)+'s');
+      els.push(el);
+    });
+  });
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -5% 0px',threshold:.08});
+  els.forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in');else io.observe(el)});
+  // jumping to a section from a link: show what's there right away
+  addEventListener('hashchange',()=>{const t=document.querySelector(location.hash);t&&t.querySelectorAll('.rv').forEach(el=>{el.classList.add('in');io.unobserve(el)})});
+})();
+
+// parallax: layers move at different speeds while the page scrolls
+(()=>{
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const $$=s=>[...document.querySelectorAll(s)];
+  const h1=document.querySelector('.hero h1'),copy=document.querySelector('.hero-copy'),mudText=document.querySelector('.mud-text');
+  // [element, px of travel across the screen]; inner screenshots scale up so moving them never shows an edge
+  const layers=[
+    ...$$('.frame img').map(el=>[el,-34,'scale(1.12)']),
+    ...$$('.phone').map(el=>[el,-70,'']),
+    ...$$('.stage').map(el=>[el,-24,'']),
+    ...$$('.person .photo').map(el=>[el,-18,'']),
+    ...$$('.steps4 li').map((el,i)=>[el,-(14+i*10),'']),
+  ];
+  let ticking=false;
+  function frame(){
+    ticking=false;const vh=innerHeight,y=scrollY;
+    if(y<vh*1.3){
+      h1&&(h1.style.transform=`translateY(${(y*.16).toFixed(1)}px)`);
+      copy&&(copy.style.transform=`translateY(${(y*.12).toFixed(1)}px)`);
+      if(h1)h1.style.opacity=Math.max(0,1-y/(vh*.9)).toFixed(3);
+      mudText&&(mudText.style.transform=`translateY(${(-y*.06).toFixed(1)}px)`);
+    }
+    for(const [el,amt,extra] of layers){
+      const r=el.parentElement.getBoundingClientRect();
+      if(r.bottom<-200||r.top>vh+200)continue;
+      const p=Math.max(-1,Math.min(1,(r.top+r.height/2-vh/2)/vh)); // -1 above … 1 below
+      el.style.transform=`translateY(${(p*amt).toFixed(1)}px) ${extra}`;
+    }
+  }
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+  addEventListener('resize',frame);frame();
+})();
+
 // team profiles: tap to expand
 document.querySelectorAll('.p-head').forEach(btn=>{
   btn.addEventListener('click',()=>{

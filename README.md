@@ -9,6 +9,7 @@ Este repositório é o site do estúdio.
 ## O que tem no site
 
 - **Abertura** com brilho colorido, o caranguejo surgindo e a página se revelando.
+- **Revelar ao rolar**, **parallax** e **cards em vidro fosco** (glassmorphism).
 - **Topo** "Da lama ao digital." com o caranguejo que sai da lama, anda sozinho e é puxado de volta quando a página rola.
 - **Sobre** a MangueX, com os perfis de Júlio e Rômulo.
 - **Projetos no ar:** Sá+ Odontologia, Luk Tattoo, Elevavert, Mercadinho Confiança, Copa Patota e um painel de vendas de demonstração.

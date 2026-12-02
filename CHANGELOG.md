@@ -2,6 +2,15 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.8.0] - 2026-12-02
+### Adicionado
+- Revelar ao rolar (estilo ScrollReveal): títulos, cartões, projetos, passos, perguntas e formulário entram com subida, desfoque e escalonamento na primeira vez que aparecem.
+- Parallax na rolagem: título e texto da abertura em velocidades diferentes, prints dos projetos deslizando dentro da janela, celulares, prévias de serviço, fotos do Sobre e passos do processo em camadas.
+- Cards em glassmorphism (vidro fosco) sobre manchas de cor desfocadas e em movimento no Sobre, Serviços, Modelos por ramo, Como trabalhamos e Contato.
+- Perfil do Rômulo com resumo do currículo: formação, estágio na FY Soluções, sistema de cobrança pelo WhatsApp e painel comercial em tempo real, tecnologias, GitHub e LinkedIn.
+### Corrigido
+- O texto curto do Júlio citava o painel em tempo real, que é projeto do Rômulo.
+
 ## [3.7.0] - 2026-12-02
 ### Adicionado
 - Abertura no estilo do Arc Search: brilho colorido girando em laranja e verde, caranguejo surgindo com a antena conectando, "Da lama ao digital." com reflexo passando, e a página se revelando com zoom e desfoque. Toca uma vez por sessão (~2,4 s), pula com clique ou Esc e fica desligada com movimento reduzido. A entrada do caranguejo da abertura espera a revelação terminar.

@@ -197,6 +197,11 @@ button,input,textarea{font:inherit;color:inherit}
 .p-areas li{border:1px solid var(--lama-3);border-radius:99px;padding:4px 12px;font-size:13.5px;color:#cdc9bf}
 .p-wa{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:99px;background:var(--uca);color:var(--lama);font-weight:600;font-size:15px;text-decoration:none}
 .p-wa:hover{background:#ff7a43}
+.p-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.p-links a.ext{color:var(--espuma);font-weight:600;font-size:14.5px;text-underline-offset:4px;text-decoration-color:var(--uca)}
+.p-links a.ext:hover{color:var(--uca)}
+.p-in .p-list{margin:12px 0 0;padding-left:18px;list-style:disc;color:#cdc9bf;font-size:14.5px;display:grid;gap:6px}
+.p-in .p-list li::marker{color:var(--uca)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.photo,.p-more,.p-in,.p-tog{transition:none}}
 @media (max-width:860px){.team{grid-template-columns:1fr}}
@@ -503,3 +508,68 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 @keyframes ixShine{from{background-position:100% 0}to{background-position:0 0}}
 @keyframes ixOut{0%{opacity:1;transform:none;filter:none}100%{opacity:0;transform:scale(1.12);filter:blur(24px);visibility:hidden}}
 @keyframes ixPage{from{transform:scale(.94);filter:blur(14px);opacity:.4}}
+
+/* ---------- scroll reveal ---------- */
+@media (prefers-reduced-motion:no-preference){
+  .rv{opacity:0;transform:translateY(44px) scale(.98);filter:blur(6px);transition:opacity .8s cubic-bezier(.2,.75,.25,1),transform .9s cubic-bezier(.2,.75,.25,1),filter .8s ease;transition-delay:var(--d,0s);will-change:opacity,transform}
+  .rv.rv-left{transform:translateX(-56px)}
+  .rv.rv-right{transform:translateX(56px)}
+  .rv.rv-zoom{transform:scale(.9)}
+  .rv.in{opacity:1;transform:none;filter:none}
+}
+
+/* ---------- glassmorphism cards ---------- */
+#sobre,#servicos,#segmentos,#como,#contato{position:relative;overflow:clip;isolation:isolate}
+.orbs{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.orbs i{position:absolute;width:38vmax;height:38vmax;border-radius:50%;filter:blur(80px);opacity:.55}
+.orbs i:nth-child(1){background:var(--uca);left:-10vmax;top:10%}
+.orbs i:nth-child(2){background:var(--mangue);right:-12vmax;top:35%}
+.orbs i:nth-child(3){background:#f7b267;left:35%;bottom:-18vmax;opacity:.45}
+#servicos .orbs i:nth-child(1),#segmentos .orbs i:nth-child(1){opacity:.35}
+#servicos .orbs i:nth-child(2),#segmentos .orbs i:nth-child(2){opacity:.3}
+#como .orbs i:nth-child(2){background:#2d9a6a}
+#contato .orbs i:nth-child(1){background:#ffd2a8;opacity:.6}
+#contato .orbs i:nth-child(2){background:var(--lama);opacity:.35}
+@media (prefers-reduced-motion:no-preference){
+  .orbs i{animation:orbFloat 14s ease-in-out infinite alternate}
+  .orbs i:nth-child(2){animation-duration:17s;animation-delay:-5s}
+  .orbs i:nth-child(3){animation-duration:20s;animation-delay:-9s}
+}
+@keyframes orbFloat{to{transform:translate(8vmax,-6vmax) scale(1.15)}}
+
+/* dark glass (on dark or colored grounds) */
+.person,.svc-panel,#pedido{
+  background:rgba(21,20,15,.55);border:1px solid rgba(244,242,236,.14);
+  -webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);
+  box-shadow:inset 0 1px 0 rgba(244,242,236,.12),0 24px 50px -24px rgba(0,0,0,.6)}
+.person.open{background:rgba(38,35,25,.62);border-color:var(--uca)}
+.svc-panel{background:rgba(21,20,15,.84)}
+.svc-panel .stage{background:rgba(19,71,51,.9)}
+/* light glass (on the cream sections) */
+.svc-group,.seg-list li,.seg-aside{
+  background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.75);border-radius:18px;
+  -webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 20px 40px -26px rgba(21,20,15,.35)}
+.svc-group{padding:20px 20px 12px}
+.svc-btn,.svc-group li:last-child .svc-btn{border-color:rgba(21,20,15,.12)}
+.svc-group li:first-child .svc-btn{border-top:0}
+.svc-group li:last-child .svc-btn{border-bottom:0}
+.seg-list{gap:16px}
+.seg-list li,.seg-list li:nth-child(n+2),.seg-list li:nth-child(n+3),.seg-list li:nth-child(n+4){padding:24px 22px 26px;border:1px solid rgba(255,255,255,.75);border-top:3px solid var(--uca)}
+.seg-aside{padding:22px}
+/* glass on the green process band */
+.steps4 li{background:rgba(244,242,236,.08);border:1px solid rgba(244,242,236,.18);border-radius:18px;padding:22px 22px 26px;
+  -webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);
+  box-shadow:inset 0 1px 0 rgba(244,242,236,.18),0 24px 44px -26px rgba(0,0,0,.55)}
+@media (max-width:860px){
+  .svc-group{padding:16px 14px 14px}
+  .svc-btn,.svc-group li:last-child .svc-btn{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8)}
+  .svc-btn[aria-selected="true"]{background:var(--lama);border-color:var(--lama)}
+}
+@media (max-width:560px){.steps4 li{padding:16px 14px 18px}}
+/* browsers without backdrop-filter: keep cards readable */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .person,.svc-panel,#pedido{background:rgba(21,20,15,.92)}
+  .svc-group,.seg-list li,.seg-aside{background:rgba(255,255,255,.85)}
+  .steps4 li{background:rgba(19,71,51,.9)}
+}
