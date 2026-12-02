@@ -589,3 +589,13 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
   .svc-group,.seg-list li,.seg-aside{background:rgba(255,255,255,.85)}
   .steps4 li{background:rgba(19,71,51,.9)}
 }
+
+/* service list (desktop): rounded rows instead of a square highlight */
+@media (min-width:861px){
+  .svc-group ul{display:grid;gap:4px}
+  .svc-btn,.svc-group li:last-child .svc-btn,.svc-group li:first-child .svc-btn{border:1px solid transparent;border-radius:14px;padding:13px 12px;transition:background-color .25s,border-color .25s,box-shadow .25s,transform .3s cubic-bezier(.34,1.6,.5,1)}
+  .svc-btn:hover{background:rgba(255,255,255,.5)}
+  .svc-btn[aria-selected="true"]{background:rgba(255,255,255,.85);border-color:rgba(255,255,255,.95);box-shadow:0 10px 24px -14px rgba(21,20,15,.35),inset 0 0 0 1.5px rgba(242,102,43,.35);transform:translateX(4px)}
+}
+.svc-btn:focus{outline:none}
+.svc-btn:focus-visible{outline:3px solid var(--uca);outline-offset:2px;border-radius:14px}
