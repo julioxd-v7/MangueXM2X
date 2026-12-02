@@ -117,9 +117,25 @@ button,input,textarea{font:inherit;color:inherit}
 .mud{position:absolute;z-index:2;left:0;right:0;bottom:0;height:clamp(150px,19vw,300px);color:var(--lama)}
 .mud svg{position:absolute;inset:auto 0 0;width:100%;height:100%}
 .mud-text{position:absolute;z-index:3;left:0;right:0;bottom:clamp(22px,3vw,40px);color:#b9b5aa;font-size:15px}
-.mud-text p{max-width:62rem}
-.mud-text a{color:var(--espuma);text-decoration:underline;text-decoration-color:rgba(244,242,236,.3);text-underline-offset:3px}
-.mud-text a:hover{text-decoration-color:var(--uca)}
+.mq{display:flex;align-items:center;gap:16px}
+.mq-label{flex:none;padding-left:var(--gutter);font-family:var(--display);font-stretch:70%;font-weight:760;font-size:15px;color:var(--uca)}
+.mq-view{position:relative;display:flex;overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;gap:12px;padding-right:12px;flex:none}
+.mq-pill{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;color:var(--espuma);padding:9px 10px 9px 16px;border-radius:99px;
+  background:rgba(244,242,236,.07);border:1px solid rgba(244,242,236,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  transition:background-color .25s,border-color .25s,transform .3s cubic-bezier(.34,1.7,.5,1),color .25s}
+.mq-pill b{font-weight:600;font-size:15px}
+.mq-pill span{font-size:13px;color:#9a968c;transition:color .25s}
+.mq-pill i{font-style:normal;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--uca);color:var(--lama);font-size:13px}
+.mq-pill:hover,.mq-pill:focus-visible{background:var(--uca);border-color:var(--uca);color:var(--lama);transform:scale(1.06)}
+.mq-pill:hover span,.mq-pill:focus-visible span{color:var(--lama)}
+.mq-pill:hover i,.mq-pill:focus-visible i{background:var(--lama);color:var(--uca)}
+@media (prefers-reduced-motion:no-preference){
+  .mq-track{animation:mq 32s linear infinite}
+  .mq-view:hover .mq-track,.mq-view:focus-within .mq-track{animation-play-state:paused}
+}
+@keyframes mq{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.mq-view{overflow-x:auto}.mq-track[aria-hidden]{display:none}}
 
 /* one orchestrated moment: crab climbs out of the mud, antenna connects */
 @media (prefers-reduced-motion:no-preference){
@@ -473,7 +489,7 @@ footer .credit a:hover{color:#ff7a43}
   .mk .grid3{grid-template-columns:1fr 1fr}
   .mk .grid3 .tile:nth-child(3){display:none}
   .stage{aspect-ratio:auto;min-height:260px}
-  .mud-text p{font-size:14px}
+  .mq-label{display:none}.mq-pill b{font-size:14px}
 }
 
 /* ---------- opening (Arc Search–style glow) ---------- */
