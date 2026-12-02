@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.7.0] - 2026-12-02
+### Adicionado
+- Abertura no estilo do Arc Search: brilho colorido girando em laranja e verde, caranguejo surgindo com a antena conectando, "Da lama ao digital." com reflexo passando, e a página se revelando com zoom e desfoque. Toca uma vez por sessão (~2,4 s), pula com clique ou Esc e fica desligada com movimento reduzido. A entrada do caranguejo da abertura espera a revelação terminar.
+
 ## [3.6.1] - 2026-12-02
 ### Adicionado
 - Linha final no rodapé: "© 2026 MangueX" e "Desenvolvido pela MangueX".

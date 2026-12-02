@@ -23,6 +23,17 @@ const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
   target=goal();y=target;tick();
 })();
 
+// opening: unlock scroll when it ends; tap/click or Esc skips it
+(()=>{
+  const ix=document.getElementById('intro');const root=document.documentElement;
+  if(!ix||!root.classList.contains('intro'))return;
+  const done=()=>{root.classList.add('intro-done');ix.remove()};
+  ix.addEventListener('animationend',e=>{if(e.target===ix)done()});
+  const skip=()=>{ix.style.animation='ixOut .35s ease forwards'};
+  ix.addEventListener('click',skip);addEventListener('keydown',e=>{if(e.key==='Escape')skip()},{once:true});
+  setTimeout(()=>{if(document.getElementById('intro'))done()},4000);
+})();
+
 // team profiles: tap to expand
 document.querySelectorAll('.p-head').forEach(btn=>{
   btn.addEventListener('click',()=>{

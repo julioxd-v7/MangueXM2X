@@ -470,3 +470,36 @@ footer .credit a:hover{color:#ff7a43}
   .stage{aspect-ratio:auto;min-height:260px}
   .mud-text p{font-size:14px}
 }
+
+/* ---------- opening (Arc Search–style glow) ---------- */
+.ix{display:none}
+html.intro .ix{display:grid;place-items:center;position:fixed;inset:0;z-index:100;background:var(--lama);overflow:hidden;animation:ixOut .75s cubic-bezier(.7,0,.2,1) 2.35s forwards;cursor:pointer}
+html.intro body{overflow:hidden}
+html.intro.intro-done body{overflow:auto}
+.ix-glow{position:absolute;inset:-20%;filter:blur(70px) saturate(1.2);animation:ixSpin 6s linear infinite}
+.ix-glow i{position:absolute;width:46vmax;height:46vmax;border-radius:50%;opacity:.85;animation:ixBlob 2.6s ease-in-out infinite alternate}
+.ix-glow i:nth-child(1){background:var(--uca);left:18%;top:10%}
+.ix-glow i:nth-child(2){background:var(--mangue);right:12%;top:22%;animation-delay:-.8s}
+.ix-glow i:nth-child(3){background:#f7b267;left:30%;bottom:6%;animation-delay:-1.4s}
+.ix-glow i:nth-child(4){background:#134733;right:28%;bottom:14%;animation-delay:-2s}
+.ix-mid{position:relative;display:grid;justify-items:center;gap:18px}
+.ix-crab{width:min(34vw,220px);height:auto;color:var(--espuma);overflow:visible;filter:drop-shadow(0 0 28px rgba(242,102,43,.65));animation:ixPop .9s cubic-bezier(.34,1.6,.5,1) .15s both}
+.ix-crab .a1{animation:ixArc .3s ease-out .85s both}
+.ix-crab .a2{animation:ixArc .3s ease-out 1.05s both}
+.ix-word{font-family:var(--display);font-stretch:66%;font-weight:820;font-size:clamp(28px,4.4vw,56px);letter-spacing:-.01em;line-height:1;color:transparent;
+  background:linear-gradient(100deg,rgba(244,242,236,.35) 0%,rgba(244,242,236,.35) 35%,#fff 50%,rgba(244,242,236,.35) 65%,rgba(244,242,236,.35) 100%) 0 0/250% 100%;
+  -webkit-background-clip:text;background-clip:text;animation:ixIn .6s ease-out .55s both,ixShine 1.4s ease-in-out .7s both}
+html.intro main,html.intro .mast{animation:ixPage .9s cubic-bezier(.2,.75,.25,1) 2.4s both}
+/* hold the hero's own entrance until the opening is gone */
+html.intro.js .crab svg{animation-delay:2.75s,5.2s}
+html.intro.js .crab .arc1{animation-delay:3.95s,5.2s}
+html.intro.js .crab .arc2{animation-delay:4.2s,5.35s}
+html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s}
+@keyframes ixSpin{to{transform:rotate(360deg)}}
+@keyframes ixBlob{to{transform:translate(6vmax,-4vmax) scale(1.25)}}
+@keyframes ixPop{from{opacity:0;transform:scale(.4) translateY(30px)}}
+@keyframes ixArc{from{opacity:0;transform:translate(-14px,14px)}}
+@keyframes ixIn{from{opacity:0;transform:translateY(12px);filter:blur(8px)}}
+@keyframes ixShine{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes ixOut{0%{opacity:1;transform:none;filter:none}100%{opacity:0;transform:scale(1.12);filter:blur(24px);visibility:hidden}}
+@keyframes ixPage{from{transform:scale(.94);filter:blur(14px);opacity:.4}}

@@ -7,6 +7,7 @@ Versão atual: veja o `CHANGELOG.md`.
 index.html          página principal (só o HTML)
 css/site.css        estilos
 js/site.js          menu, serviços, caranguejo, formulário
+js/intro.js         decide se a abertura toca (uma vez por sessão)
 404.html            página de erro
 privacidade.html    política de privacidade
 painel.*            demonstração do painel de vendas
