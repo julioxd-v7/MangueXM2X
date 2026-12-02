@@ -603,3 +603,28 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 }
 .svc-btn:focus{outline:none}
 .svc-btn:focus-visible{outline:3px solid var(--uca);outline-offset:2px;border-radius:14px}
+
+/* little crab beckoning from the form's corner */
+#pedido{position:relative}
+.caller{position:absolute;right:22px;top:-46px;width:86px;pointer-events:none;z-index:2}
+.cc-crab{width:86px;height:auto;color:var(--espuma);overflow:visible;filter:drop-shadow(0 4px 0 var(--lama)) drop-shadow(0 10px 14px rgba(21,20,15,.35))}
+.cc-crab *{transform-box:fill-box}
+.cc-crab .cl{transform-origin:70% 25%}.cc-crab .cr{transform-origin:30% 25%}
+.cc-crab .bl{transform-origin:100% 0}.cc-crab .br{transform-origin:0 0}
+.cc-bubble{position:absolute;right:76px;top:-6px;white-space:nowrap;background:var(--espuma);color:var(--lama);font-weight:650;font-size:13.5px;padding:7px 12px;border-radius:14px 14px 4px 14px;box-shadow:0 8px 18px -8px rgba(21,20,15,.45)}
+@media (prefers-reduced-motion:no-preference){
+  .cc-crab{animation:ccBob 1.2s ease-in-out infinite alternate}
+  .cc-crab .cl{animation:ccWave 2.4s ease-in-out infinite}
+  .cc-crab .cr{animation:ccWave2 2.4s ease-in-out .15s infinite}
+  .cc-crab .bl{animation:legL .3s ease-in-out infinite alternate}
+  .cc-crab .br{animation:legR .3s ease-in-out .15s infinite alternate}
+  .cc-crab .a1{animation:blink 1.2s steps(1) infinite}
+  .cc-crab .a2{animation:blink 1.2s steps(1) .6s infinite}
+  .cc-bubble{animation:ccSay 4.8s ease-in-out infinite;transform-origin:100% 100%}
+}
+@keyframes ccBob{to{transform:translateY(-5px)}}
+@keyframes ccWave{0%,40%,100%{transform:none}8%,24%{transform:rotate(-22deg)}16%,32%{transform:rotate(6deg)}}
+@keyframes ccWave2{0%,40%,100%{transform:none}8%,24%{transform:rotate(18deg)}16%,32%{transform:rotate(-4deg)}}
+@keyframes ccSay{0%,8%{opacity:0;transform:scale(.6)}14%,62%{opacity:1;transform:none}70%,100%{opacity:0;transform:scale(.85)}}
+@media (max-width:860px){#pedido{margin-top:48px}}
+@media (max-width:560px){.caller{right:14px;top:-38px;width:70px}.cc-crab{width:70px}.cc-bubble{right:62px;font-size:12.5px}}

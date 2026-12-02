@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.10.0] - 2026-12-02
+### Adicionado
+- Formulário de contato: caranguejinho no canto de cima do card, acenando com as garras, mexendo as pernas e piscando a antena, com o balão "Bora conversar?" aparecendo e sumindo.
+
 ## [3.9.2] - 2026-12-02
 ### Adicionado
 - Marquee da abertura: botão tracejado "Aqui futuramente estará o seu · Fale com a gente", que leva ao formulário de contato.
