@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.11.1] - 2026-12-02
+### Mudado
+- Marquee: "Aqui futuramente estará o seu!" com exclamação.
+
 ## [3.11.0] - 2026-12-02
 ### Mudado
 - Faixa de dados do Sobre (Base, Atendimento, Desenvolvedores) virou três cartões de vidro com ícone, título grande e uma linha de detalhe; o de Desenvolvedores mostra as fotos dos dois. Cartões sobem ao passar o mouse e o pino da localização pulsa.
