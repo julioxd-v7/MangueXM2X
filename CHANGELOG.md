@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.3.2] - 2026-12-02
+### Corrigido
+- Fotos de Rômulo e Júlio estavam trocadas.
+
 ## [3.3.1] - 2026-12-02
 ### Mudado
 - Fotos reais de Rômulo e Júlio nos perfis do Sobre.
