@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.10.3] - 2026-12-02
+### Mudado
+- Botão "Falar com Júlio no WhatsApp" confirmado no número dele, (81) 99992-7862, com mensagem "Olá, Júlio!".
+
 ## [3.10.2] - 2026-12-02
 ### Mudado
 - Botão "Falar com Rômulo no WhatsApp" agora abre o WhatsApp do Rômulo: (81) 98894-9059.
