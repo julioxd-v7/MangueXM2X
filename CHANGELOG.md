@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.4.2] - 2026-12-02
+### Mudado
+- Nome "MangueX" do topo infla e treme junto com o caranguejo ao passar o mouse, e acompanha a sacudidinha de quando está parado.
+
 ## [3.4.1] - 2026-12-02
 ### Mudado
 - Botão do menu: "WhatsApp" virou "Orçamento", laranja, e leva ao formulário de contato no fim da página.

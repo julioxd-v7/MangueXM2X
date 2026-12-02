@@ -32,6 +32,7 @@ button,input,textarea{font:inherit;color:inherit}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:720;font-stretch:76%;font-size:24px;letter-spacing:-.02em}
 .brand svg{width:40px;height:auto;color:var(--uca)}
 .crabtn svg{overflow:visible;transform-origin:50% 70%}
+.crabtn{gap:14px}
 .crabtn svg *{transform-box:fill-box}
 .crabtn .bl{transform-origin:100% 0}.crabtn .br{transform-origin:0 0}
 .crabtn .cl{transform-origin:70% 20%}.crabtn .cr{transform-origin:30% 20%}
@@ -46,6 +47,12 @@ button,input,textarea{font:inherit;color:inherit}
   .crabtn:hover .a2,.crabtn:focus-visible .a2{animation:blink .7s steps(1) .35s infinite}
   .crabtn:active svg{transform:scale(1.15);transition-duration:.08s}
 }
+.crabtn .wm{display:inline-block;transform-origin:0 60%}
+@media (prefers-reduced-motion:no-preference){
+  .crabtn .wm{animation:idle 5s ease-in-out infinite}
+  .crabtn:hover .wm,.crabtn:focus-visible .wm{animation:jitter .22s ease-in-out infinite alternate;transform:scale(1.2)}
+}
+@keyframes jitter{0%{transform:scale(1.2) translate(0,0) rotate(-1.5deg)}50%{transform:scale(1.22) translate(1px,-1px) rotate(1deg)}100%{transform:scale(1.2) translate(-1px,1px) rotate(-.5deg)}}
 @keyframes idle{0%,86%,100%{transform:none}90%{transform:translateX(-2px) rotate(-3deg)}94%{transform:translateX(2px) rotate(3deg)}}
 @keyframes legL{to{transform:rotate(-9deg)}}
 @keyframes legR{to{transform:rotate(9deg)}}
