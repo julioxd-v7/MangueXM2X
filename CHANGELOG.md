@@ -2,6 +2,11 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.10.5] - 2026-12-02
+### Mudado
+- Perfis com nome completo: Rômulo Matheus e Júlio Vinícius.
+- Os dois cards do Sobre ficam sempre do mesmo tamanho, lado a lado, e abrem e fecham juntos.
+
 ## [3.10.4] - 2026-12-02
 ### Corrigido
 - Texto curto do Rômulo não cita mais o SENAC (dava a entender que ele desenvolve pelo SENAC); a formação continua no perfil aberto.

@@ -99,8 +99,9 @@ const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 // team profiles: tap to expand
 document.querySelectorAll('.p-head').forEach(btn=>{
   btn.addEventListener('click',()=>{
-    const card=btn.closest('.person'),open=!card.classList.contains('open');
-    card.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);
+    // both cards open and close together so they stay the same size side by side
+    const open=!btn.closest('.person').classList.contains('open');
+    document.querySelectorAll('.person').forEach(card=>{card.classList.toggle('open',open);card.querySelector('.p-head').setAttribute('aria-expanded',open)});
   });
 });
 

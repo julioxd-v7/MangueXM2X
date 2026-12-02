@@ -628,3 +628,12 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 @keyframes ccSay{0%,8%{opacity:0;transform:scale(.6)}14%,62%{opacity:1;transform:none}70%,100%{opacity:0;transform:scale(.85)}}
 @media (max-width:860px){#pedido{margin-top:48px}}
 @media (max-width:560px){.caller{right:14px;top:-38px;width:70px}.cc-crab{width:70px}.cc-bubble{right:62px;font-size:12.5px}}
+
+/* team cards: always the same size, side by side */
+.team{align-items:stretch}
+.person{display:flex;flex-direction:column}
+.person .p-head{flex:none;align-items:flex-start}
+.person .p-more{flex:1}
+.person .p-in{display:flex;flex-direction:column}
+.person .p-in .p-links,.person .p-in > .p-wa{margin-top:auto}
+.person .p-in > .p-wa{align-self:flex-start}
