@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.11.0] - 2026-12-02
+### Mudado
+- Faixa de dados do Sobre (Base, Atendimento, Desenvolvedores) virou três cartões de vidro com ícone, título grande e uma linha de detalhe; o de Desenvolvedores mostra as fotos dos dois. Cartões sobem ao passar o mouse e o pino da localização pulsa.
+
 ## [3.10.5] - 2026-12-02
 ### Mudado
 - Perfis com nome completo: Rômulo Matheus e Júlio Vinícius.

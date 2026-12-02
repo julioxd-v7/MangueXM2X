@@ -637,3 +637,28 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 .person .p-in{display:flex;flex-direction:column}
 .person .p-in .p-links,.person .p-in > .p-wa{margin-top:auto}
 .person .p-in > .p-wa{align-self:flex-start}
+
+/* facts strip: glass tiles with icons */
+.facts{gap:16px;border-top:0;padding-top:0}
+.fact{position:relative;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto;column-gap:16px;align-content:start;padding:20px 22px;border-radius:18px;
+  background:rgba(244,242,236,.06);border:1px solid rgba(244,242,236,.14);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  box-shadow:inset 0 1px 0 rgba(244,242,236,.1);transition:transform .35s cubic-bezier(.34,1.6,.5,1),border-color .25s,background-color .25s}
+.fact:hover{transform:translateY(-4px);border-color:rgba(242,102,43,.6);background:rgba(244,242,236,.09)}
+.fact .f-ic,.fact .f-avs{grid-row:1/4;align-self:start}
+.f-ic{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:rgba(242,102,43,.14);color:var(--uca)}
+.f-ic svg{width:24px;height:24px}
+.f-ping{position:absolute;inset:0;border-radius:14px;border:2px solid var(--uca);opacity:0}
+.f-avs{display:flex;padding-top:2px}
+.f-avs img{width:40px;height:40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--uca),0 0 0 4px var(--lama)}
+.f-avs img+img{margin-left:-12px}
+.fact dt{color:#8f8b81;font-size:13.5px}
+.fact dd{margin:2px 0 6px;font-family:var(--display);font-stretch:72%;font-weight:760;font-size:clamp(22px,2vw,28px);line-height:1.05;color:var(--espuma)}
+.fact p{color:#b9b5aa;font-size:14px;line-height:1.45}
+@media (prefers-reduced-motion:no-preference){
+  .f-ping{animation:fping 2.4s ease-out infinite}
+  .fact:hover .f-ic svg{animation:fhop .5s cubic-bezier(.34,1.7,.5,1)}
+  .fact:hover .f-avs img+img{margin-left:-4px}
+  .f-avs img{transition:margin .3s}
+}
+@keyframes fping{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.5)}}
+@keyframes fhop{40%{transform:translateY(-5px) rotate(-6deg)}}
