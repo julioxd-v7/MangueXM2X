@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.13.0] - 2026-12-02
+### Adicionado
+- Perguntas frequentes: "Mas qual seria o meu benefício tendo um site?", como primeira pergunta.
+
 ## [3.12.2] - 2026-12-02
 ### Mudado
 - Cartão "Desenvolvedores" do Sobre: no lugar das fotos (que já aparecem nos perfis logo abaixo), um ícone de notebook com linhas de código coloridas sendo digitadas.
