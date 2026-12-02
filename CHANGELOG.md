@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.8.1] - 2026-12-02
+### Mudado
+- Fotos de Júlio e Rômulo trocadas pelas fotos de perfil do GitHub (julioxd-v7 e romulomatheusilva).
+
 ## [3.8.0] - 2026-12-02
 ### Adicionado
 - Revelar ao rolar (estilo ScrollReveal): títulos, cartões, projetos, passos, perguntas e formulário entram com subida, desfoque e escalonamento na primeira vez que aparecem.
