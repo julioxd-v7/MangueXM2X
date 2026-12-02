@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.10.4] - 2026-12-02
+### Corrigido
+- Texto curto do Rômulo não cita mais o SENAC (dava a entender que ele desenvolve pelo SENAC); a formação continua no perfil aberto.
+
 ## [3.10.3] - 2026-12-02
 ### Mudado
 - Botão "Falar com Júlio no WhatsApp" confirmado no número dele, (81) 99992-7862, com mensagem "Olá, Júlio!".
