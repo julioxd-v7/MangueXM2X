@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.5.0] - 2026-12-02
+### Adicionado
+- Caranguejo da abertura se mexe sozinho: anda de lado para lá e para cá com as pernas se mexendo, abre e fecha as garras e a antena pisca, num ciclo de 9 segundos.
+
 ## [3.4.2] - 2026-12-02
 ### Mudado
 - Nome "MangueX" do topo infla e treme junto com o caranguejo ao passar o mouse, e acompanha a sacudidinha de quando está parado.
