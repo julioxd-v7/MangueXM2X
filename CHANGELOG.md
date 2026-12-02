@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.4.0] - 2026-12-02
+### Adicionado
+- Perguntas frequentes com efeito ao passar o mouse: faixa escura entra da esquerda, o texto desliza e o botão + vira um círculo laranja girando.
+
 ## [3.3.3] - 2026-12-02
 ### Mudado
 - Cargo nos perfis: "Desenvolvedor e CO".

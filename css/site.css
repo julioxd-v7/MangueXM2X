@@ -334,10 +334,16 @@ button,input,textarea{font:inherit;color:inherit}
 .faq h2{font-size:clamp(42px,5.4vw,84px)}
 .faq details{border-top:1px solid #d5d0c3}
 .faq details:last-child{border-bottom:1px solid #d5d0c3}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:580;font-size:19px}
+.faq summary{position:relative;isolation:isolate;list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 14px 22px 0;font-weight:580;font-size:19px;transition:padding .35s cubic-bezier(.2,.75,.25,1),color .25s}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--display);font-size:28px;line-height:.8;color:var(--uca);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary::before{content:"";position:absolute;z-index:-1;inset:6px -14px;border-radius:12px;background:var(--lama);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.75,.25,1)}
+.faq summary::after{content:"";flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--uca);color:var(--uca);background-image:linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor);background-size:14px 2px,2px 14px;background-position:center;background-repeat:no-repeat;transition:transform .35s cubic-bezier(.34,1.7,.5,1),background-color .25s,color .25s}
+.faq summary:hover,.faq summary:focus-visible{color:var(--espuma);padding-left:14px}
+.faq summary:hover::before,.faq summary:focus-visible::before{transform:scaleX(1)}
+.faq summary:hover::after,.faq summary:focus-visible::after{background-color:var(--uca);color:var(--lama);transform:rotate(90deg) scale(1.08)}
+.faq details[open] summary::after{transform:rotate(45deg);background-color:var(--uca);color:var(--lama)}
+.faq details[open] summary:hover::after{transform:rotate(135deg) scale(1.08)}
+@media (prefers-reduced-motion:reduce){.faq summary,.faq summary::before,.faq summary::after{transition:none}}
 .faq details p{padding:0 0 24px;max-width:44rem;color:#4d4a43}
 
 /* ---------- contact ---------- */
