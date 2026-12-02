@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.9.2] - 2026-12-02
+### Adicionado
+- Marquee da abertura: botão tracejado "Aqui futuramente estará o seu · Fale com a gente", que leva ao formulário de contato.
+
 ## [3.9.1] - 2026-12-02
 ### Corrigido
 - Serviços (computador): o serviço selecionado deixou de virar um bloco quadrado; agora é um cartão arredondado, branco, com contorno laranja suave. O contorno de foco ao clicar também foi tirado (continua para quem navega pelo teclado).

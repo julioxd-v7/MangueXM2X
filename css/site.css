@@ -134,6 +134,10 @@ button,input,textarea{font:inherit;color:inherit}
   .mq-track{animation:mq 32s linear infinite}
   .mq-view:hover .mq-track,.mq-view:focus-within .mq-track{animation-play-state:paused}
 }
+.mq-you{border:1.5px dashed var(--uca);background:rgba(242,102,43,.12)}
+.mq-you b{color:var(--espuma)}
+.mq-you span{color:var(--uca)}
+.mq-you i{font-size:18px;font-weight:600}
 @keyframes mq{to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.mq-view{overflow-x:auto}.mq-track[aria-hidden]{display:none}}
 
