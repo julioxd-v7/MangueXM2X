@@ -14,7 +14,7 @@ Este repositório é o site do estúdio.
 - **Sobre** a MangueX, com os perfis de Júlio e Rômulo.
 - **Projetos no ar:** Sá+ Odontologia, Luk Tattoo, Elevavert, Mercadinho Confiança, Copa Patota e um painel de vendas de demonstração.
 - **Serviços:** sites (institucional, landing page, agendamento, loja) e sistemas (sob medida, painéis em tempo real, integração com WhatsApp, manutenção), cada um com uma mini-prévia.
-- **Modelos por ramo:** dentistas, advogados, academias, restaurantes, bares e imobiliárias.
+- **Para o seu ramo:** dentistas, advogados, academias, restaurantes, bares e imobiliárias.
 - **Como trabalhamos**, **perguntas frequentes** e **formulário** que monta a mensagem pronta no WhatsApp.
 - Página **404**, **política de privacidade** (LGPD), links curtos (`/whatsapp`, `/orcamento`…), cabeçalhos de segurança e SEO.
 

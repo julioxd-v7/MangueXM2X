@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.10.1] - 2026-12-02
+### Corrigido
+- Seção de ramos deixa claro que todos os sites são feitos do zero: título "Pensado para o seu ramo", texto de abertura e nota "O seu ramo não está aqui?" reescritos, "Todos os sites vêm com" e link do rodapé "Para o seu ramo".
+
 ## [3.10.0] - 2026-12-02
 ### Adicionado
 - Formulário de contato: caranguejinho no canto de cima do card, acenando com as garras, mexendo as pernas e piscando a antena, com o balão "Bora conversar?" aparecendo e sumindo.
