@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.16.0] - 2026-12-02
+### Adicionado
+- Sobre: "Nossa história", com a decisão de 3 de novembro de 2026 e uma linha do tempo (ideia, marca, primeiros clientes, portfólio crescendo, site da MangueX).
+
 ## [3.15.0] - 2026-12-02
 ### Adicionado
 - Sobre: cartão "Por que fechar com a gente" com seis benefícios (fala direto com quem programa, preço fechado por escrito, domínio no seu nome, feito do zero para o celular, pedido pronto no WhatsApp, ajustes do seu jeito).

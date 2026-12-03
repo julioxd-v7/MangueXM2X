@@ -738,3 +738,18 @@ html.intro.js .crab .legsL,html.intro.js .crab .legsR{animation-delay:3.65s,5.2s
 .benefits li{transition:transform .3s cubic-bezier(.34,1.6,.5,1)}
 .benefits li:hover{transform:translateX(4px)}
 @media (max-width:560px){.benefits ul{grid-template-columns:1fr}.benefits li:nth-child(2){border-top:1px solid rgba(244,242,236,.1)}}
+
+/* our story + timeline (Sobre) */
+.story{margin-top:30px;max-width:34rem}
+.story h3{font-family:var(--display);font-stretch:72%;font-weight:720;font-size:26px;line-height:1.1;margin-bottom:8px;color:var(--uca)}
+.story > p{color:#cdc9bf}
+.timeline{position:relative;margin-top:20px;display:grid;gap:14px;padding-left:4px}
+.timeline::before{content:"";position:absolute;left:71px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--uca),rgba(242,102,43,.15))}
+.timeline li{position:relative;display:grid;grid-template-columns:52px 1fr;gap:38px;align-items:start}
+.timeline li::before{content:"";position:absolute;left:62px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--lama);border:2px solid var(--uca)}
+.timeline li.now::before{background:var(--uca);box-shadow:0 0 0 6px rgba(242,102,43,.2)}
+.timeline time{font-family:var(--display);font-stretch:72%;font-weight:720;font-size:15px;color:var(--espuma);text-align:right;white-space:nowrap;padding-top:1px}
+.timeline b{display:block;color:var(--espuma);font-weight:600;font-size:15.5px}
+.timeline span{color:#b9b5aa;font-size:14px;line-height:1.45}
+@media (prefers-reduced-motion:no-preference){.timeline li.now::before{animation:pulseDot 2s ease-out infinite}}
+@keyframes pulseDot{0%{box-shadow:0 0 0 0 rgba(242,102,43,.45)}100%{box-shadow:0 0 0 12px rgba(242,102,43,0)}}
