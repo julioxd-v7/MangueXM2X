@@ -2,6 +2,10 @@
 
 Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). Versões no padrão MAJOR.MINOR.PATCH.
 
+## [3.17.1] - 2026-12-02
+### Mudado
+- Perfil do Júlio no mesmo tamanho do do Rômulo, com a parte de segurança dos sites da MangueX.
+
 ## [3.17.0] - 2026-12-02
 ### Mudado
 - Favicon com fundo branco.
